@@ -4,12 +4,12 @@ A personal web app: a fake Photos screen where the card in the photo changes int
 
 ## 1. Put it online (free, GitHub Pages)
 1. On github.com, create a new **public** repo, e.g. `photos`.
-2. Upload `index.html`, `manifest.json` and `sw.js` (Add file → Upload files → Commit).
+2. Upload `index.html`, `manifest.json`, `sw.js` and the three icon files (Add file → Upload files → Commit).
 3. Repo **Settings → Pages** → Source: *Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
 4. After ~1 minute it's live at `https://<your-username>.github.io/photos/`.
    (The camera only works over https, so it must be opened from this address, not as a local file.)
 
-Optional: add a 180×180 `icon.png` to the repo to set the Home Screen icon.
+Also upload `icon.png`, `icon-192.png` and `icon-512.png` so the Home Screen icon shows.
 
 ## 2. Install on your iPhone
 1. Open the link in **Safari** → Share → **Add to Home Screen**.
